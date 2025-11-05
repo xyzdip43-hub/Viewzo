@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Viewzy — Earn viewzy</title>
+  <meta name="color-scheme" content="dark">
+  <style>
+    :root{
+      --bg:#050507;
+      --card:#0e0e12;
+      --muted:#9aa0a6;
+      --accent:#7c3aed;
+      --accent2:#06b6d4;
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+      --maxw:420px;
+      --success:#10b981;
+      --danger:#ef4444;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:
+      radial-gradient(800px 300px at 10% 10%, rgba(124,58,237,0.06), transparent 8%),
+      radial-gradient(700px 250px at 90% 90%, rgba(6,182,212,0.03), transparent 8%),
+      var(--bg); color:#ececec; font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial; -webkit-font-smoothing:antialiased}
+    .app{max-width:var(--maxw);margin:18px auto;min-height:calc(100vh - 36px);display:flex;flex-direction:column;gap:14px;padding:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:var(--radius); padding:14px; box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+    .header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:50px;height:50px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;color:#040405;font-weight:900;font-size:18px}
+    h1{font-size:18px;margin:0}
+    .muted{color:var(--muted);font-size:13px}
+    .small{font-size:13px}
+    .balance{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .bal-left{display:flex;flex-direction:column}
+    .bal-num{font-size:32px;font-weight:800;letter-spacing:0.4px}
+    .controls{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#050505;border:none;padding:10px 12px;border-radius:10px;font-weight:700;cursor:pointer}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);padding:9px;border-radius:10px;cursor:pointer}
+    .note{background:linear-gradient(90deg, rgba(124,58,237,0.06), rgba(6,182,212,0.03));padding:10px;border-radius:10px;color:var(--muted);font-size:13px}
+    .ad-area{height:260px;border-radius:10px;background:linear-gradient(180deg,#0b0b0b,#070707);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;padding:12px}
+    .ad-box{width:100%;height:180px;border-radius:10px;background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;color:var(--muted)}
+    .ad-controls{display:none;flex-direction:column;gap:8px;align-items:center}
+    label{display:block;color:var(--muted);margin-bottom:6px;font-size:13px}
+    input,select{width:100%;background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px;border-radius:8px;color:#ececec}
+    .nav{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;width:calc(var(--maxw) - 36px);display:flex;justify-content:space-between;gap:8px;padding:6px}
+    .nav button{flex:1;background:var(--card);border-radius:12px;padding:12px;border:none;color:#ddd;font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px}
+    .nav svg{width:20px;height:20px;stroke:currentColor}
+    .tiny{font-size:12px}
+    .muted-2{color:#7e8085}
+    .footer{font-size:12px;color:var(--muted);text-align:center;margin-top:6px}
+    .flex-row{display:flex;gap:10px}
+    .hidden{display:none}
+    @media (max-width:420px){.app{margin:10px;padding:12px}.nav{width:calc(100% - 28px)}}
+  </style>
+</head>
+<body>
+  <!-- trimmed for brevity -->
+</body>
+</html>
